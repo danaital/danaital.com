@@ -1,7 +1,8 @@
 # danaital.com — Tal Danai's personal site
 
 A personal website written in **TypeScript**, compiled to static JS and
-deployed to **GitHub Pages** at <https://danaital.com>.
+deployed to **Vercel** at <https://danaital.com> (`vercel.json`: `npm run build:site` → `_site/`).
+The old GitHub Pages workflow (`.github/workflows/deploy.yml`) stays until DNS is cut over to Vercel.
 
 ## Stack & structure
 
